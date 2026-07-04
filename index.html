@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mauri-Citat — حجز ملاعب كرة القدم</title>
+<meta name="description" content="حمّل تطبيق Mauri-Citat لحجز ملاعب كرة القدم في موريتانيا">
+<script>
+  var PLAY  = 'https://play.google.com/store/apps/details?id=engs.mauri.citat';
+  var APPLE = 'https://apps.apple.com/app/id6772883634';
+  var ua = navigator.userAgent || '';
+  if (/iPhone|iPad|iPod/i.test(ua)) {
+    location.replace(APPLE);
+  } else if (/Android/i.test(ua)) {
+    location.replace(PLAY);
+  }
+  // غير ذلك (كمبيوتر): تبقى الصفحة ظاهرة بالزرين
+</script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #0F4D2E;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 40px 32px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+  }
+  .logo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+  }
+  h1 { color: #0F4D2E; font-size: 26px; margin-bottom: 8px; }
+  p  { color: #666; font-size: 15px; line-height: 1.7; margin-bottom: 28px; }
+  .btn {
+    display: block;
+    padding: 14px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+  }
+  .play  { background: #1D9E75; color: #fff; }
+  .apple { background: #111;    color: #fff; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img class="logo" src="https://raw.githubusercontent.com/osmsmix/mauri-citat-guide-assets/main/logo_circular.png" alt="Mauri-Citat">
+    <h1>Mauri-Citat</h1>
+    <p>تطبيق حجز ملاعب كرة القدم في موريتانيا.<br>احجز ملعبك، تابع مبارياتك، وكوّن فريقك.</p>
+    <a class="btn play"  href="https://play.google.com/store/apps/details?id=engs.mauri.citat">تنزيل لأجهزة أندرويد</a>
+    <a class="btn apple" href="https://apps.apple.com/app/id6772883634">تنزيل لأجهزة آيفون</a>
+  </div>
+</body>
+</html>
